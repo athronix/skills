@@ -81,6 +81,26 @@
       }
     },
     {
+      "name": "hos-winvm-ssh-tunnel",
+      "description": "从零构建 HarmonyOS 宿主机（WorkBuddy 沙箱）→ Windows VM 的 SSH 免密（纯公钥）通道，并支持可验证的精确销毁。覆盖：宿主机生成密钥、Windows 联网安装 OpenSSH Server（MSI 优先，zip/winget 回退，无需 ISO）、启动并自启 sshd、幂等改写 sshd_config、部署 authorized_keys 与 ACL、防火墙来源收窄、四段式验证、只读体检、journal v2 驱动的逐条回滚。默认保留密码认证方法、恒禁空密码与 none 匿名登录、只对宿主机开放。只用两端 OS 原生能力，不依赖 MCP/桥/外部通道。Use when: 鸿蒙沙箱要到 Windows VM 的免密 SSH；Windows 默认没装 sshd；Add-WindowsCapability 报 0x800f0954 需回退下载；账户无密码；需要一段可直接粘贴到管理员 PowerShell 的脚本；需要可逆可重跑的 build/destroy 往返测试；需要只读体检与错误报告日志。",
+      "version": "2.3.0",
+      "source": "https://github.com/athronix/hos-winvm-ssh-tunnel",
+      "x-athronix": {
+        "fullName": "athronix/hos-winvm-ssh-tunnel",
+        "visibility": "private",
+        "cloneUrl": "https://github.com/athronix/hos-winvm-ssh-tunnel.git",
+        "defaultBranch": "main",
+        "topics": [],
+        "pushedAt": "2026-12-01T03:35:56Z",
+        "release": {},
+        "marker": {
+          "format": "skill-marker/v1",
+          "skill": "SKILL.md",
+          "market": "athronix/skills"
+        }
+      }
+    },
+    {
       "name": "new-domain-name-nginx-proxy",
       "description": "This skill should be used when deploying a brand-new service behind an nginx HTTPS reverse proxy on a fresh domain, especially when one service exposes multiple endpoint types at once: SPA frontend, regular non-streaming HTTP API, SSE streaming API, file upload and static assets. Trigger scenarios include: 新服务上线配 nginx 反代, 给新服务配置新域名反向代理, 前端后端同源反代, location 分发多端点, SPA history 刷新 404, SSE 流式接口被缓冲, 普通 API 反代超时, 文件上传 502 或 413, proxy_pass 尾斜杠, location 尾斜杠 POST 降级 301, 新域名 HTTPS, certbot Let's Encrypt 证书签发与续期, ",
       "version": "1.2.0",
@@ -158,7 +178,7 @@
     {
       "name": "winvm-plugin-deploy",
       "description": "WinVM Bridge（workbuddy-virtual-win-plugin）鸿蒙宿主 + Windows VM 双端部署/卸载/复验的唯一执行权威。结构 = 5 步部署（①建 ssh 免密通道 ②取包装 host 端 ③起 tunnel 并验证 ④装 VM 端（含全局 npm 上游 agent-browser/agent-desktop）、起 mcp/a2a service、上游工具面判据 ⑤verify（三探针 + 终态矩阵 + 上游工具面））+ 3 步卸载（①停 tunnel 卸 host ②停 VM 服务 + 卸 VM 模块 + 卸上游 CLI ③拆 ssh 通道 --remove-ssh-tunnel yes|no 默认 no）；--purge-all 一键回到裸机（②追加 2e 运行时深清 node/codebuddy/私钥，③的同一 SYSTEM 任务里卸 sshd MSI 与两处 authorized_keys）。每步一个脚本、可单独重跑、失败定点重来；第 1 步失败时只给用户一条可整段粘贴的 VM 管理员 PowerShell 命令（远端脚本只从技能仓取、Gitee/GitHub 双源",
-      "version": "2.5.9",
+      "version": "2.6.4",
       "source": "https://github.com/athronix/winvm-plugin-deploy",
       "x-athronix": {
         "fullName": "athronix/winvm-plugin-deploy",
@@ -166,12 +186,12 @@
         "cloneUrl": "https://github.com/athronix/winvm-plugin-deploy.git",
         "defaultBranch": "main",
         "topics": [],
-        "pushedAt": "2026-11-20T04:29:34Z",
+        "pushedAt": "2026-12-01T03:38:45Z",
         "release": {
-          "tag": "v2.5.9",
-          "url": "https://github.com/athronix/winvm-plugin-deploy/releases/tag/v2.5.9",
-          "asset": "https://github.com/athronix/winvm-plugin-deploy/releases/download/v2.5.9/winvm-plugin-deploy-2.5.9.zip",
-          "published": "2026-11-20T04:29:39Z"
+          "tag": "v2.6.4",
+          "url": "https://github.com/athronix/winvm-plugin-deploy/releases/tag/v2.6.4",
+          "asset": "https://github.com/athronix/winvm-plugin-deploy/releases/download/v2.6.4/winvm-plugin-deploy-2.6.4.zip",
+          "published": "2026-12-01T03:38:45Z"
         },
         "marker": {
           "format": "skill-marker/v1",
@@ -241,6 +261,6 @@
     "linkFiles": "<skill>.link.json = machine-generated repo hyperlink",
     "consumerNotes": "Any AI agent may install a skill: git clone a <skill>.link.json target repo (private needs PAT) or download release asset zip from release.asset.",
     "syncedBy": "github.com/skills/.github/workflows/sync-marketplace.yml",
-    "syncedAt": "2026-11-30T11:51:38+00:00"
+    "syncedAt": "2026-12-01T03:40:07+00:00"
   }
 }

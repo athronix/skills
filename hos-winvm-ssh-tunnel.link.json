@@ -1,0 +1,10 @@
+{
+  "skill": "hos-winvm-ssh-tunnel",
+  "repo": "https://github.com/athronix/hos-winvm-ssh-tunnel",
+  "clone": "https://github.com/athronix/hos-winvm-ssh-tunnel.git",
+  "visibility": "private",
+  "version": "2.3.0",
+  "defaultBranch": "main",
+  "release": "",
+  "package": ""
+}
