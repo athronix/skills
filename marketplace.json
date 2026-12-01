@@ -91,8 +91,13 @@
         "cloneUrl": "https://github.com/athronix/hos-winvm-ssh-tunnel.git",
         "defaultBranch": "main",
         "topics": [],
-        "pushedAt": "2026-12-01T03:35:56Z",
-        "release": {},
+        "pushedAt": "2026-12-01T03:41:36Z",
+        "release": {
+          "tag": "v2.3.0",
+          "url": "https://github.com/athronix/hos-winvm-ssh-tunnel/releases/tag/v2.3.0",
+          "asset": "https://github.com/athronix/hos-winvm-ssh-tunnel/releases/download/v2.3.0/hos-winvm-ssh-tunnel-2.3.0.zip",
+          "published": "2026-12-01T03:41:41Z"
+        },
         "marker": {
           "format": "skill-marker/v1",
           "skill": "SKILL.md",
@@ -261,6 +266,6 @@
     "linkFiles": "<skill>.link.json = machine-generated repo hyperlink",
     "consumerNotes": "Any AI agent may install a skill: git clone a <skill>.link.json target repo (private needs PAT) or download release asset zip from release.asset.",
     "syncedBy": "github.com/skills/.github/workflows/sync-marketplace.yml",
-    "syncedAt": "2026-12-01T03:40:07+00:00"
+    "syncedAt": "2026-12-01T03:42:54+00:00"
   }
 }

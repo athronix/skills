@@ -5,6 +5,6 @@
   "visibility": "private",
   "version": "2.3.0",
   "defaultBranch": "main",
-  "release": "",
-  "package": ""
+  "release": "https://github.com/athronix/hos-winvm-ssh-tunnel/releases/tag/v2.3.0",
+  "package": "https://github.com/athronix/hos-winvm-ssh-tunnel/releases/download/v2.3.0/hos-winvm-ssh-tunnel-2.3.0.zip"
 }
