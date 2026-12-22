@@ -1,0 +1,10 @@
+{
+  "skill": "karpathy-guidelines",
+  "repo": "https://github.com/athronix/karpathy-guidelines",
+  "clone": "https://github.com/athronix/karpathy-guidelines.git",
+  "visibility": "private",
+  "version": "1.0.0",
+  "defaultBranch": "main",
+  "release": "https://github.com/athronix/karpathy-guidelines/releases/tag/v1.0.0",
+  "package": "https://github.com/athronix/karpathy-guidelines/releases/download/v1.0.0/karpathy-guidelines-1.0.0.zip"
+}
