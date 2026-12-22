@@ -3,8 +3,8 @@
   "repo": "https://github.com/athronix/ddd-skill",
   "clone": "https://github.com/athronix/ddd-skill.git",
   "visibility": "private",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "defaultBranch": "main",
-  "release": "https://github.com/athronix/ddd-skill/releases/tag/v2.3.0",
-  "package": "https://github.com/athronix/ddd-skill/releases/download/v2.3.0/ddd-skill-2.3.0.zip"
+  "release": "https://github.com/athronix/ddd-skill/releases/tag/v2.4.0",
+  "package": "https://github.com/athronix/ddd-skill/releases/download/v2.4.0/ddd-skill-2.4.0.zip"
 }

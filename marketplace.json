@@ -33,7 +33,7 @@
     {
       "name": "ddd-skill",
       "description": "文档驱动开发(DDD) - Document Drived Development。 适用于所有开发场景：新项目、项目升级、继续完善、功能新增、Bug修复。强制七阶段流程：调研→设计→实现→验证→迭代→配套→交付。七大核心原则：文档化一切、文档驱动、测试驱动、变更原子化、索引即时同步、先调研再设计、文档逻辑一致性（硬性前置）。必须维护六个关键索引文件（位于 .dev/ 目录）。新增：文档复用策略（场景B/C/D）、最小修改原则、Bug修复标记策略（测试通过后物理删除）",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "source": "https://github.com/athronix/ddd-skill",
       "x-athronix": {
         "fullName": "athronix/ddd-skill",
@@ -41,12 +41,12 @@
         "cloneUrl": "https://github.com/athronix/ddd-skill.git",
         "defaultBranch": "main",
         "topics": [],
-        "pushedAt": "2026-12-22T03:35:52Z",
+        "pushedAt": "2026-12-22T07:41:18Z",
         "release": {
-          "tag": "v2.3.0",
-          "url": "https://github.com/athronix/ddd-skill/releases/tag/v2.3.0",
-          "asset": "https://github.com/athronix/ddd-skill/releases/download/v2.3.0/ddd-skill-2.3.0.zip",
-          "published": "2026-12-22T03:35:58Z"
+          "tag": "v2.4.0",
+          "url": "https://github.com/athronix/ddd-skill/releases/tag/v2.4.0",
+          "asset": "https://github.com/athronix/ddd-skill/releases/download/v2.4.0/ddd-skill-2.4.0.zip",
+          "published": "2026-12-22T07:41:23Z"
         },
         "marker": {
           "format": "skill-marker/v1",
@@ -341,6 +341,6 @@
     "linkFiles": "<skill>.link.json = machine-generated repo hyperlink",
     "consumerNotes": "Any AI agent may install a skill: git clone a <skill>.link.json target repo (private needs PAT) or download release asset zip from release.asset.",
     "syncedBy": "github.com/skills/.github/workflows/sync-marketplace.yml",
-    "syncedAt": "2026-12-22T07:14:02+00:00"
+    "syncedAt": "2026-12-22T07:42:28+00:00"
   }
 }
