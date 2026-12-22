@@ -1,0 +1,10 @@
+{
+  "skill": "project-handover",
+  "repo": "https://github.com/athronix/project-handover",
+  "clone": "https://github.com/athronix/project-handover.git",
+  "visibility": "private",
+  "version": "1.0.0",
+  "defaultBranch": "main",
+  "release": "https://github.com/athronix/project-handover/releases/tag/v1.0.0",
+  "package": "https://github.com/athronix/project-handover/releases/download/v1.0.0/project-handover-1.0.0.zip"
+}

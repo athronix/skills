@@ -206,6 +206,31 @@
       }
     },
     {
+      "name": "project-handover",
+      "description": "通用项目移交 - Project Handover。当任何 AI Agent 或开发者需要接手一个项目、或把项目移交给另一个 Agent、另一台机器、另一个会话/团队时使用：收集并提炼开发背景、当前进度、架构与约束、已验证与未验证状态、后续路线、环境与经验避坑，产出项目内可被目标 Agent 发现的移交文档/档案，并完成脱敏、可迁移性处理、验证与提交/部署。支持 WorkBuddy、OpenCode、Claude Code、Codex、DSH 等任意 Agent，覆盖同机换 Agent、跨机迁移与纯会话交接。触发词：项目移交、项目交接、handover、写移交书、交接文档、让别的 agent 接手、换 agent 继续开发、迁移到另一台机器、归档项目、onboarding 文档",
+      "version": "1.0.0",
+      "source": "https://github.com/athronix/project-handover",
+      "x-athronix": {
+        "fullName": "athronix/project-handover",
+        "visibility": "private",
+        "cloneUrl": "https://github.com/athronix/project-handover.git",
+        "defaultBranch": "main",
+        "topics": [],
+        "pushedAt": "2026-12-22T07:58:34Z",
+        "release": {
+          "tag": "v1.0.0",
+          "url": "https://github.com/athronix/project-handover/releases/tag/v1.0.0",
+          "asset": "https://github.com/athronix/project-handover/releases/download/v1.0.0/project-handover-1.0.0.zip",
+          "published": "2026-12-22T07:58:39Z"
+        },
+        "marker": {
+          "format": "skill-marker/v1",
+          "skill": "SKILL.md",
+          "market": "athronix/skills"
+        }
+      }
+    },
+    {
       "name": "session-backfill",
       "description": "历史会话批量梳理与台账回填。当用户显式要求批量梳理、回填或校准某个 session / 全部历史输入时使用：读取 history 与分页 transcript 证据，按实时台账同一规则回填/校准意图台账、进展台账、任务树与项目文档，逐批 validate + mark-audited，可断点续跑与幂等重跑。不自动触发，不替代 hook 作业。",
       "version": "1.0.0",
@@ -366,6 +391,6 @@
     "linkFiles": "<skill>.link.json = machine-generated repo hyperlink",
     "consumerNotes": "Any AI agent may install a skill: git clone a <skill>.link.json target repo (private needs PAT) or download release asset zip from release.asset.",
     "syncedBy": "github.com/skills/.github/workflows/sync-marketplace.yml",
-    "syncedAt": "2026-12-22T07:44:47+00:00"
+    "syncedAt": "2026-12-22T07:59:37+00:00"
   }
 }
