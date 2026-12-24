@@ -57,8 +57,8 @@
     },
     {
       "name": "figma-design",
-      "description": "Figma 设计资产获取、离线解析与本地参考交付。适用于：从 Figma 导出高保真设计给 AI Agent/用户阅读、在 Figma MCP quota 受限时改用本地 .fig 文件、或使用 fig2design / fig2html / openfig-cli / fig-kiwi / kiwi-schema 等工具把 .fig 转成 JSON、HTML、截图与目录结构。触发词：Figma 高保真、导出 Figma 设计、Figma 设计稿、figma mcp、figma quota、quota 限制、.fig 文件解析、fig2design、fig2html、openfig-cli、kiwi-schema、fig-kiwi、design-to-code、把设计稿放到 docs/ui-design、给 agent 参考的高保真设计。",
-      "version": "1.0.1",
+      "description": "Figma 设计资产获取、离线解析与本地参考交付。适用于：从 Figma 导出高保真设计给 AI Agent/用户阅读、在 Figma MCP quota 受限时改用本地 .fig 文件、或使用 fig2design / fig2html / openfig-cli / fig-kiwi / kiwi-schema 等工具把 .fig 转成 JSON、HTML、截图与目录结构。内置 figma-cli 工具链：额度守卫（座位配额/429 冷却）、增量导出、插件零额度通道（Plugin API）、zip 归一化与离线画廊。触发词：Figma 高保真、导出 Figma 设计、Figma 设计稿、figma mcp、figma quota、quota 限制、figma-cli、座位额度、429 Retry-After、Plugin API 导出、.fig 文件解析、fig2design、fig2html、openfig-cli、kiwi-schema、fig-kiwi、design-to-code、把设计稿放到 docs/ui-design、给 agent 参考的高保真设计、figma 插件导出。",
+      "version": "1.1.0",
       "source": "https://github.com/athronix/figma-design",
       "x-athronix": {
         "fullName": "athronix/figma-design",
@@ -66,12 +66,12 @@
         "cloneUrl": "https://github.com/athronix/figma-design.git",
         "defaultBranch": "main",
         "topics": [],
-        "pushedAt": "2026-12-23T10:10:04Z",
+        "pushedAt": "2026-12-24T09:37:43Z",
         "release": {
-          "tag": "v1.0.1",
-          "url": "https://github.com/athronix/figma-design/releases/tag/v1.0.1",
-          "asset": "https://github.com/athronix/figma-design/releases/download/v1.0.1/figma-design-1.0.1.zip",
-          "published": "2026-12-23T10:10:10Z"
+          "tag": "v1.1.0",
+          "url": "https://github.com/athronix/figma-design/releases/tag/v1.1.0",
+          "asset": "https://github.com/athronix/figma-design/releases/download/v1.1.0/figma-design-1.1.0.zip",
+          "published": "2026-12-24T09:37:49Z"
         },
         "marker": {
           "format": "skill-marker/v1",
@@ -416,6 +416,6 @@
     "linkFiles": "<skill>.link.json = machine-generated repo hyperlink",
     "consumerNotes": "Any AI agent may install a skill: git clone a <skill>.link.json target repo (private needs PAT) or download release asset zip from release.asset.",
     "syncedBy": "github.com/skills/.github/workflows/sync-marketplace.yml",
-    "syncedAt": "2026-12-24T08:59:43+00:00"
+    "syncedAt": "2026-12-24T09:38:53+00:00"
   }
 }
