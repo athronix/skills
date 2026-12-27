@@ -1,0 +1,10 @@
+{
+  "skill": "software-products-design",
+  "repo": "https://github.com/athronix/software-products-design",
+  "clone": "https://github.com/athronix/software-products-design.git",
+  "visibility": "private",
+  "version": "1.1.0",
+  "defaultBranch": "main",
+  "release": "https://github.com/athronix/software-products-design/releases/tag/v1.1.0",
+  "package": "https://github.com/athronix/software-products-design/releases/download/v1.1.0/software-products-design-1.1.0.zip"
+}

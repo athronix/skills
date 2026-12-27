@@ -306,6 +306,31 @@
       }
     },
     {
+      "name": "software-products-design",
+      "description": "软件产品设计规格的全生命周期编写、评审与门禁。以 8 大维度 / 24 个子项（战略边界、领域与数据、业务流程与规则、交互与多端、集成契约、非功能质量、可观测与运维、验收与运营）为完备性骨架，把产品定义写成架构、开发、测试、运维、实施都能直接消费的契约。内置 design_score.py 完备度体检与骨架生成、五道评审闸门、裁剪档位（full/mvp/b2b/c-end/hardware）、以及与本机 UI/架构/测试/安全类 skill 的融合路由。触发词：产品设计、产品规格、PRD、需求文档、产品定义、设计评审、需求评审、完备性检查、状态机设计、数据字典、非功能需求、NFR、验收标准、埋点方案、上线检查、设计文档打分、software product design、product spec、design review。",
+      "version": "1.1.0",
+      "source": "https://github.com/athronix/software-products-design",
+      "x-athronix": {
+        "fullName": "athronix/software-products-design",
+        "visibility": "private",
+        "cloneUrl": "https://github.com/athronix/software-products-design.git",
+        "defaultBranch": "main",
+        "topics": [],
+        "pushedAt": "2026-12-27T02:42:09Z",
+        "release": {
+          "tag": "v1.1.0",
+          "url": "https://github.com/athronix/software-products-design/releases/tag/v1.1.0",
+          "asset": "https://github.com/athronix/software-products-design/releases/download/v1.1.0/software-products-design-1.1.0.zip",
+          "published": "2026-12-27T02:42:13Z"
+        },
+        "marker": {
+          "format": "skill-marker/v1",
+          "skill": "SKILL.md",
+          "market": "athronix/skills"
+        }
+      }
+    },
+    {
       "name": "swp-deploy-generator",
       "description": "为软件项目构建标准化部署套件：统一入口 + 三维矩阵（host/docker × 本机/远程 × 源码/仓库/发布包）+ 8 动作（deploy/undeploy/start/stop/restart/status/logs/health）+ .env 默认值与 --deploy-* 覆盖 + 8×8 全矩阵计时验证与避坑手册。当用户说'给项目搞部署脚本'、'做部署套件'、'设计 deploy 统一入口'、'部署体系怎么测试验证'、'支持本机和远程源码和发布包的部署'时使用。模板为 bash+ssh+docker 路线并注明 k8s 等他栈扩展位。",
       "version": "1.4.0",
@@ -416,6 +441,6 @@
     "linkFiles": "<skill>.link.json = machine-generated repo hyperlink",
     "consumerNotes": "Any AI agent may install a skill: git clone a <skill>.link.json target repo (private needs PAT) or download release asset zip from release.asset.",
     "syncedBy": "github.com/skills/.github/workflows/sync-marketplace.yml",
-    "syncedAt": "2026-12-26T08:47:54+00:00"
+    "syncedAt": "2026-12-27T02:43:47+00:00"
   }
 }
