@@ -307,8 +307,8 @@
     },
     {
       "name": "software-products-design",
-      "description": "软件产品设计规格的全生命周期编写、评审与门禁。以 8 大维度 / 24 个子项（战略边界、领域与数据、业务流程与规则、交互与多端、集成契约、非功能质量、可观测与运维、验收与运营）为完备性骨架，把产品定义写成架构、开发、测试、运维、实施都能直接消费的契约。内置 design_score.py 完备度体检与骨架生成、五道评审闸门、裁剪档位（full/mvp/b2b/c-end/hardware）、以及与本机 UI/架构/测试/安全类 skill 的融合路由。触发词：产品设计、产品规格、PRD、需求文档、产品定义、设计评审、需求评审、完备性检查、状态机设计、数据字典、非功能需求、NFR、验收标准、埋点方案、上线检查、设计文档打分、software product design、product spec、design review。",
-      "version": "1.1.0",
+      "description": "软件产品设计规格的全生命周期编写、评审与门禁。以 8 大维度 / 24 个子项 / 72 条原子级设计要素（战略边界、领域与数据、业务流程与规则、交互与多端、集成契约、非功能质量、可观测与运维、验收与运营）为完备性骨架，把产品定义写成架构、开发、测试、运维、实施都能直接消费的契约。每条原子项含职责定义、设计指引、编写规范、落地样例。内置 design_score.py 的 24 项体检、72 条原子级体检与骨架生成、五道评审闸门、裁剪档位（full/mvp/b2b/c-end/hardware）、以及与本机 UI/架构/测试/安全类 skill 的融合路由。触发词：产品设计、产品规格、PRD、需求文档、产品定义、设计评审、需求评审、完备性检查、72 条、原子级设计、状态机设计、数据字典、非功能需求、NFR、验收标准、埋点方案、上线检查、设计文档打分、software product design、product spec、design review。",
+      "version": "1.2.0",
       "source": "https://github.com/athronix/software-products-design",
       "x-athronix": {
         "fullName": "athronix/software-products-design",
@@ -316,12 +316,12 @@
         "cloneUrl": "https://github.com/athronix/software-products-design.git",
         "defaultBranch": "main",
         "topics": [],
-        "pushedAt": "2026-12-27T02:42:09Z",
+        "pushedAt": "2026-12-27T03:08:37Z",
         "release": {
-          "tag": "v1.1.0",
-          "url": "https://github.com/athronix/software-products-design/releases/tag/v1.1.0",
-          "asset": "https://github.com/athronix/software-products-design/releases/download/v1.1.0/software-products-design-1.1.0.zip",
-          "published": "2026-12-27T02:42:13Z"
+          "tag": "v1.2.0",
+          "url": "https://github.com/athronix/software-products-design/releases/tag/v1.2.0",
+          "asset": "https://github.com/athronix/software-products-design/releases/download/v1.2.0/software-products-design-1.2.0.zip",
+          "published": "2026-12-27T03:08:42Z"
         },
         "marker": {
           "format": "skill-marker/v1",
@@ -441,6 +441,6 @@
     "linkFiles": "<skill>.link.json = machine-generated repo hyperlink",
     "consumerNotes": "Any AI agent may install a skill: git clone a <skill>.link.json target repo (private needs PAT) or download release asset zip from release.asset.",
     "syncedBy": "github.com/skills/.github/workflows/sync-marketplace.yml",
-    "syncedAt": "2026-12-27T02:43:47+00:00"
+    "syncedAt": "2026-12-27T03:10:26+00:00"
   }
 }
